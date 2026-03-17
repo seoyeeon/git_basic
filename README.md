@@ -56,6 +56,7 @@ git log
 - 나이 *24*
 - 직군 : [풀스택 개발자][https://www.google.com/search?q=%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&oq=%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORiABDIHCAEQABiABDIHCAIQABiABDINCAMQABiDARixAxiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQLhiABDIHCAkQABiABNIBCDIzODdqMGo0qAIAsAIB&sourceid=chrome&ie=UTF-8]
 - 좋아하는 것 : 강아지
+- 취미 : 그림그리기
 
 # 신규 변경사항~
 - 신규 개발 사항을 추가해볼게요 ^_^
